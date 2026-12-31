@@ -1,19 +1,16 @@
-# AI-Powered Job Market Intelligence Dashboard
+# Customer Churn Prediction & Retention Analytics
 
-Explore job-posting patterns, salary ranges, locations and skill mentions.
+A baseline machine-learning workflow to explore customer attributes and classify churn in a demonstration dataset.
 
-**Data note:** `data/sample_job_postings.csv` is synthetic demonstration data generated for this portfolio. It is not scraped from live job boards and cannot support claims about actual market demand.
+**Data note:** The CSV contains synthetic customer records generated for learning. It is not real customer data.
 
 ## Run
 ```bash
 pip install -r requirements.txt
-python src/analyze_jobs.py
+python src/train_model.py
 ```
 
-The script validates and cleans the data, then exports role, location and skill summaries to `outputs/`.
+The script preprocesses numerical and categorical features, trains logistic regression, prints classification metrics and saves the fitted pipeline in `outputs/`.
 
-## Power BI
-Import the sample CSV and the generated output CSVs into Power BI Desktop. Suggested visuals: postings by role, average salary by role, postings by location, skill frequency, and slicers for location/employment type.
-
-## SQL
-See `sql/job_market_analysis.sql`. Import the CSV into a SQL table named `job_postings` before running the queries.
+## Limitations
+This is a learning baseline. Performance on synthetic data does not demonstrate real-world predictive accuracy. Validate on representative, permitted data before any business use.
