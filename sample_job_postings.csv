@@ -1,0 +1,181 @@
+job_id,job_title,company,location,min_experience_years,salary_lpa,skills,employment_type
+JOB0001,Python Developer,Sample Company 38,Bengaluru,5,4.4,"Machine Learning, Statistics",Internship
+JOB0002,Python Developer,Sample Company 09,Chennai,6,15.3,"Excel, Machine Learning, Power BI, Statistics, Tableau",Internship
+JOB0003,Product Analyst,Sample Company 37,Pune,5,14.4,"Excel, Python, SQL, Statistics",Contract
+JOB0004,Data Engineer,Sample Company 34,Pune,2,3.7,"AWS, Power BI, SQL",Internship
+JOB0005,Python Developer,Sample Company 15,Chennai,2,10.0,"AWS, Machine Learning, SQL, Tableau",Contract
+JOB0006,Python Developer,Sample Company 15,Pune,4,9.6,"Power BI, Python",Contract
+JOB0007,Data Analyst,Sample Company 14,Nagpur,6,15.1,"Machine Learning, Statistics",Contract
+JOB0008,Data Analyst,Sample Company 37,Pune,6,14.8,"Excel, Python, Statistics",Full-time
+JOB0009,Data Analyst,Sample Company 07,Pune,0,13.0,"AWS, Excel, Python, Statistics, Tableau",Internship
+JOB0010,BI Analyst,Sample Company 25,Mumbai,0,7.6,"Power BI, SQL, Statistics",Internship
+JOB0011,Product Analyst,Sample Company 38,Bengaluru,1,3.9,"Excel, Machine Learning, Power BI, SQL",Contract
+JOB0012,BI Analyst,Sample Company 23,Nagpur,7,9.1,"Excel, Power BI, Statistics",Internship
+JOB0013,Data Analyst,Sample Company 04,Nagpur,5,9.9,"Excel, Python, Tableau",Contract
+JOB0014,Data Analyst,Sample Company 22,Nagpur,3,8.7,"AWS, Tableau",Internship
+JOB0015,BI Analyst,Sample Company 16,Chennai,0,4.8,"Excel, Statistics",Internship
+JOB0016,Data Engineer,Sample Company 12,Nagpur,6,7.1,"AWS, Excel, Power BI, Python, Tableau",Internship
+JOB0017,Data Analyst,Sample Company 21,Nagpur,1,7.6,"Power BI, SQL",Contract
+JOB0018,Data Engineer,Sample Company 30,Hyderabad,2,11.8,"AWS, Excel, Power BI, Python",Internship
+JOB0019,Data Engineer,Sample Company 19,Nagpur,0,10.4,"Statistics, Tableau",Full-time
+JOB0020,BI Analyst,Sample Company 35,Pune,2,11.7,"Power BI, Python, Statistics",Contract
+JOB0021,Data Analyst,Sample Company 43,Hyderabad,3,14.7,"Excel, Machine Learning, Tableau",Full-time
+JOB0022,Python Developer,Sample Company 20,Chennai,1,10.1,"Power BI, Python",Internship
+JOB0023,Python Developer,Sample Company 37,Bengaluru,7,5.1,"Machine Learning, Power BI, Python, Statistics, Tableau",Full-time
+JOB0024,BI Analyst,Sample Company 33,Nagpur,7,4.6,"Python, SQL, Statistics, Tableau",Contract
+JOB0025,BI Analyst,Sample Company 17,Pune,6,15.1,"Machine Learning, Python, Statistics, Tableau",Contract
+JOB0026,BI Analyst,Sample Company 40,Pune,7,5.5,"AWS, Python, Statistics",Contract
+JOB0027,Data Analyst,Sample Company 33,Chennai,7,16.4,"Machine Learning, Power BI, Python, SQL",Full-time
+JOB0028,Python Developer,Sample Company 39,Bengaluru,5,6.9,"AWS, Excel, Python, SQL",Contract
+JOB0029,Data Analyst,Sample Company 06,Bengaluru,6,5.3,"AWS, Machine Learning",Contract
+JOB0030,Product Analyst,Sample Company 02,Pune,2,14.7,"Excel, Tableau",Full-time
+JOB0031,Product Analyst,Sample Company 01,Pune,1,5.0,"Power BI, Statistics, Tableau",Full-time
+JOB0032,BI Analyst,Sample Company 19,Pune,6,13.7,"Excel, Machine Learning, SQL, Tableau",Contract
+JOB0033,Python Developer,Sample Company 06,Mumbai,7,9.0,"AWS, Statistics",Contract
+JOB0034,Product Analyst,Sample Company 23,Pune,7,3.4,"Power BI, SQL, Tableau",Contract
+JOB0035,Data Engineer,Sample Company 19,Bengaluru,7,11.9,"AWS, Excel, SQL, Tableau",Full-time
+JOB0036,Data Analyst,Sample Company 13,Nagpur,2,6.5,"Excel, Machine Learning, Power BI, Statistics, Tableau",Contract
+JOB0037,Data Engineer,Sample Company 27,Pune,3,8.6,"Power BI, Statistics, Tableau",Contract
+JOB0038,Python Developer,Sample Company 24,Pune,2,14.2,"Machine Learning, SQL, Tableau",Full-time
+JOB0039,Business Analyst,Sample Company 37,Pune,2,5.2,"AWS, Machine Learning, Power BI, SQL, Tableau",Contract
+JOB0040,Data Analyst,Sample Company 32,Bengaluru,1,3.8,"Excel, Python, SQL, Statistics, Tableau",Full-time
+JOB0041,Data Engineer,Sample Company 14,Chennai,4,16.1,"AWS, Power BI, Statistics",Contract
+JOB0042,BI Analyst,Sample Company 42,Hyderabad,2,8.6,"Excel, Machine Learning, Python, SQL, Statistics",Full-time
+JOB0043,Data Engineer,Sample Company 05,Chennai,6,16.5,"AWS, Excel, Machine Learning, SQL, Tableau",Full-time
+JOB0044,Data Analyst,Sample Company 37,Mumbai,2,15.9,"Machine Learning, Power BI, Python, Statistics, Tableau",Internship
+JOB0045,Python Developer,Sample Company 22,Bengaluru,3,6.5,"Excel, Power BI, Python, Statistics, Tableau",Internship
+JOB0046,Python Developer,Sample Company 09,Nagpur,1,17.2,"Excel, Power BI, Statistics",Full-time
+JOB0047,Product Analyst,Sample Company 38,Hyderabad,5,15.1,"AWS, Power BI, Statistics, Tableau",Internship
+JOB0048,Business Analyst,Sample Company 27,Nagpur,4,5.0,"Excel, Power BI, SQL, Statistics",Contract
+JOB0049,Data Engineer,Sample Company 07,Chennai,7,15.0,"Excel, Power BI, SQL, Statistics, Tableau",Internship
+JOB0050,Business Analyst,Sample Company 32,Mumbai,0,12.2,"AWS, Excel, Machine Learning, Tableau",Full-time
+JOB0051,Data Analyst,Sample Company 26,Hyderabad,3,10.8,"Machine Learning, Python",Contract
+JOB0052,Data Analyst,Sample Company 35,Bengaluru,5,12.9,"AWS, Power BI, Python, Statistics, Tableau",Full-time
+JOB0053,Data Engineer,Sample Company 40,Nagpur,6,7.1,"AWS, Excel, Python, Statistics",Contract
+JOB0054,Data Analyst,Sample Company 04,Chennai,4,8.7,"Excel, Machine Learning, Power BI",Internship
+JOB0055,Product Analyst,Sample Company 42,Hyderabad,6,10.2,"Python, Statistics",Full-time
+JOB0056,Product Analyst,Sample Company 19,Bengaluru,2,12.6,"AWS, Power BI, SQL",Contract
+JOB0057,Data Analyst,Sample Company 31,Mumbai,0,9.8,"Power BI, SQL",Contract
+JOB0058,Product Analyst,Sample Company 33,Nagpur,4,18.0,"Excel, Power BI, Python, Statistics, Tableau",Full-time
+JOB0059,Data Engineer,Sample Company 37,Bengaluru,0,18.0,"AWS, Statistics",Full-time
+JOB0060,Data Analyst,Sample Company 11,Pune,3,14.7,"Machine Learning, Power BI, SQL, Tableau",Full-time
+JOB0061,Data Analyst,Sample Company 03,Nagpur,4,15.0,"Excel, Machine Learning, SQL, Statistics, Tableau",Contract
+JOB0062,Data Analyst,Sample Company 30,Nagpur,7,14.6,"AWS, Excel",Contract
+JOB0063,Data Engineer,Sample Company 23,Mumbai,5,12.5,"Excel, Power BI, SQL, Statistics, Tableau",Full-time
+JOB0064,Data Engineer,Sample Company 23,Chennai,5,3.8,"Machine Learning, Python, SQL, Statistics, Tableau",Internship
+JOB0065,Business Analyst,Sample Company 39,Hyderabad,5,5.6,"SQL, Tableau",Internship
+JOB0066,Product Analyst,Sample Company 27,Hyderabad,4,12.5,"Python, Statistics",Contract
+JOB0067,BI Analyst,Sample Company 31,Pune,5,17.1,"Excel, Machine Learning, Python, SQL, Tableau",Full-time
+JOB0068,Python Developer,Sample Company 41,Hyderabad,1,5.0,"Power BI, Tableau",Full-time
+JOB0069,Product Analyst,Sample Company 19,Bengaluru,3,6.3,"Power BI, Python, SQL, Statistics, Tableau",Contract
+JOB0070,Python Developer,Sample Company 07,Pune,0,11.5,"AWS, Power BI, Python, SQL",Internship
+JOB0071,Business Analyst,Sample Company 35,Hyderabad,4,9.5,"Machine Learning, Power BI, Statistics, Tableau",Internship
+JOB0072,Product Analyst,Sample Company 06,Chennai,6,10.8,"AWS, Excel, Statistics, Tableau",Internship
+JOB0073,Python Developer,Sample Company 22,Bengaluru,0,4.1,"Excel, Python, Tableau",Contract
+JOB0074,Business Analyst,Sample Company 03,Nagpur,7,15.4,"Power BI, Python, SQL, Statistics, Tableau",Full-time
+JOB0075,Data Engineer,Sample Company 06,Mumbai,2,17.4,"AWS, Excel, Statistics, Tableau",Full-time
+JOB0076,Python Developer,Sample Company 41,Mumbai,2,6.1,"AWS, Excel, Machine Learning, Power BI, Python",Full-time
+JOB0077,Product Analyst,Sample Company 25,Pune,6,17.9,"AWS, Excel, Python, SQL, Tableau",Internship
+JOB0078,Python Developer,Sample Company 15,Bengaluru,6,9.5,"Machine Learning, Power BI",Contract
+JOB0079,Business Analyst,Sample Company 40,Chennai,0,6.5,"AWS, Excel, Python",Full-time
+JOB0080,Python Developer,Sample Company 01,Bengaluru,2,15.7,"Machine Learning, Power BI, Python",Full-time
+JOB0081,Data Engineer,Sample Company 17,Nagpur,4,8.1,"AWS, Excel, Power BI, Statistics, Tableau",Contract
+JOB0082,Product Analyst,Sample Company 14,Mumbai,0,8.1,"Excel, Machine Learning, Power BI, Python, Statistics",Contract
+JOB0083,Product Analyst,Sample Company 41,Mumbai,5,5.7,"Excel, Power BI, Statistics, Tableau",Full-time
+JOB0084,Product Analyst,Sample Company 31,Hyderabad,3,12.0,"AWS, Excel, Python",Full-time
+JOB0085,Data Engineer,Sample Company 44,Nagpur,4,10.2,"Excel, Machine Learning, Python, SQL",Contract
+JOB0086,Product Analyst,Sample Company 04,Bengaluru,4,9.6,"Excel, Machine Learning, Power BI, Statistics, Tableau",Contract
+JOB0087,Data Analyst,Sample Company 13,Nagpur,5,14.2,"Excel, Power BI, Statistics, Tableau",Internship
+JOB0088,Data Engineer,Sample Company 43,Hyderabad,7,10.0,"AWS, Excel, SQL",Contract
+JOB0089,BI Analyst,Sample Company 04,Pune,4,15.0,"Power BI, Python, Statistics",Full-time
+JOB0090,Data Analyst,Sample Company 41,Nagpur,6,14.6,"Machine Learning, Python, SQL, Statistics, Tableau",Contract
+JOB0091,Python Developer,Sample Company 36,Hyderabad,0,6.5,"AWS, Statistics",Full-time
+JOB0092,Data Engineer,Sample Company 24,Bengaluru,6,16.4,"Power BI, Python, SQL, Statistics",Internship
+JOB0093,Data Engineer,Sample Company 38,Chennai,2,11.9,"AWS, Machine Learning, Power BI, Python",Internship
+JOB0094,Business Analyst,Sample Company 30,Bengaluru,5,13.8,"Python, SQL, Tableau",Internship
+JOB0095,Data Engineer,Sample Company 18,Mumbai,1,11.6,"Machine Learning, Power BI, Tableau",Full-time
+JOB0096,Python Developer,Sample Company 16,Bengaluru,0,4.0,"AWS, Power BI, SQL, Statistics, Tableau",Internship
+JOB0097,Product Analyst,Sample Company 28,Chennai,2,9.3,"Power BI, Python, SQL",Contract
+JOB0098,Business Analyst,Sample Company 25,Pune,7,10.9,"AWS, Machine Learning, Power BI, Statistics, Tableau",Contract
+JOB0099,Business Analyst,Sample Company 15,Pune,1,16.1,"Excel, Power BI, Python, Statistics, Tableau",Full-time
+JOB0100,Data Engineer,Sample Company 28,Hyderabad,6,17.9,"Excel, Power BI, SQL",Internship
+JOB0101,Python Developer,Sample Company 09,Pune,4,4.5,"Machine Learning, Power BI, Python, Statistics",Internship
+JOB0102,Data Analyst,Sample Company 42,Chennai,5,3.6,"AWS, Python, Statistics, Tableau",Full-time
+JOB0103,Product Analyst,Sample Company 21,Pune,4,7.7,"Python, Tableau",Full-time
+JOB0104,Python Developer,Sample Company 35,Bengaluru,7,6.1,"SQL, Statistics",Contract
+JOB0105,Python Developer,Sample Company 38,Bengaluru,0,10.6,"AWS, Excel, Power BI, Python, Statistics",Full-time
+JOB0106,Data Engineer,Sample Company 21,Chennai,4,7.8,"Excel, Power BI, SQL",Full-time
+JOB0107,Data Engineer,Sample Company 15,Pune,7,3.7,"AWS, Power BI, Python, Statistics",Internship
+JOB0108,Data Analyst,Sample Company 15,Bengaluru,0,3.1,"Python, Statistics, Tableau",Contract
+JOB0109,Data Analyst,Sample Company 26,Pune,4,15.7,"Machine Learning, Python, SQL, Statistics, Tableau",Internship
+JOB0110,BI Analyst,Sample Company 21,Bengaluru,7,15.8,"AWS, Python",Contract
+JOB0111,Product Analyst,Sample Company 27,Chennai,7,8.4,"AWS, Machine Learning, Python",Contract
+JOB0112,Python Developer,Sample Company 28,Pune,6,3.4,"Machine Learning, Power BI, Python, SQL, Statistics",Full-time
+JOB0113,Product Analyst,Sample Company 32,Pune,5,7.8,"Excel, Python, SQL, Statistics",Full-time
+JOB0114,Business Analyst,Sample Company 35,Mumbai,0,3.1,"AWS, Excel, Machine Learning, Python, SQL",Contract
+JOB0115,Data Analyst,Sample Company 39,Hyderabad,4,12.3,"Excel, Machine Learning, SQL, Statistics, Tableau",Full-time
+JOB0116,Business Analyst,Sample Company 16,Mumbai,7,3.3,"Power BI, SQL, Tableau",Contract
+JOB0117,Product Analyst,Sample Company 39,Chennai,2,12.2,"Python, Tableau",Full-time
+JOB0118,BI Analyst,Sample Company 12,Nagpur,5,9.3,"AWS, Excel, Machine Learning, Statistics",Contract
+JOB0119,Product Analyst,Sample Company 05,Nagpur,7,8.9,"AWS, Excel, Machine Learning, SQL, Tableau",Full-time
+JOB0120,Business Analyst,Sample Company 41,Chennai,7,6.2,"AWS, Excel, Machine Learning, SQL",Contract
+JOB0121,BI Analyst,Sample Company 17,Hyderabad,4,14.1,"AWS, Excel, Statistics",Internship
+JOB0122,Product Analyst,Sample Company 31,Chennai,6,4.5,"AWS, Excel, Machine Learning, Tableau",Contract
+JOB0123,Python Developer,Sample Company 02,Pune,7,8.7,"Power BI, Python",Contract
+JOB0124,BI Analyst,Sample Company 26,Mumbai,3,12.0,"AWS, Power BI, Statistics, Tableau",Internship
+JOB0125,Python Developer,Sample Company 18,Nagpur,1,5.4,"AWS, Power BI, SQL, Tableau",Full-time
+JOB0126,Data Analyst,Sample Company 21,Nagpur,4,7.2,"AWS, Excel, Machine Learning, SQL",Contract
+JOB0127,Data Analyst,Sample Company 21,Hyderabad,2,3.7,"AWS, Machine Learning, Python",Full-time
+JOB0128,Python Developer,Sample Company 39,Bengaluru,1,7.4,"AWS, Python, SQL",Full-time
+JOB0129,Data Analyst,Sample Company 44,Mumbai,7,17.3,"Excel, Machine Learning, Tableau",Internship
+JOB0130,Business Analyst,Sample Company 10,Mumbai,3,15.7,"Excel, Python",Full-time
+JOB0131,Python Developer,Sample Company 08,Bengaluru,6,11.8,"AWS, Excel, Power BI, Tableau",Internship
+JOB0132,Data Engineer,Sample Company 02,Nagpur,0,17.1,"Excel, Power BI, Python, Statistics",Full-time
+JOB0133,Python Developer,Sample Company 12,Pune,6,5.7,"Machine Learning, Python, SQL",Internship
+JOB0134,Data Engineer,Sample Company 06,Chennai,4,8.1,"Power BI, Python, SQL",Contract
+JOB0135,Data Analyst,Sample Company 42,Bengaluru,7,14.7,"Excel, Machine Learning, Python, Tableau",Full-time
+JOB0136,Python Developer,Sample Company 16,Bengaluru,2,17.3,"Excel, Power BI, Python, Tableau",Full-time
+JOB0137,Data Analyst,Sample Company 08,Hyderabad,4,6.1,"AWS, Power BI",Full-time
+JOB0138,Product Analyst,Sample Company 01,Pune,7,10.0,"Power BI, SQL, Statistics",Internship
+JOB0139,Data Engineer,Sample Company 33,Hyderabad,3,5.3,"Excel, Machine Learning, Power BI, Python, Tableau",Contract
+JOB0140,BI Analyst,Sample Company 03,Nagpur,5,6.2,"Excel, Machine Learning, Power BI, Python, SQL",Contract
+JOB0141,Business Analyst,Sample Company 29,Nagpur,0,17.9,"AWS, Tableau",Full-time
+JOB0142,Data Analyst,Sample Company 20,Bengaluru,6,8.9,"Power BI, SQL, Statistics",Internship
+JOB0143,Python Developer,Sample Company 32,Nagpur,3,12.9,"AWS, Statistics",Internship
+JOB0144,Business Analyst,Sample Company 04,Nagpur,7,3.6,"Excel, Machine Learning, SQL, Tableau",Contract
+JOB0145,Data Engineer,Sample Company 30,Pune,2,17.2,"AWS, Machine Learning, Python, Statistics, Tableau",Contract
+JOB0146,BI Analyst,Sample Company 07,Nagpur,4,16.6,"Power BI, Statistics, Tableau",Internship
+JOB0147,Data Engineer,Sample Company 18,Hyderabad,3,4.9,"Excel, Python, Statistics",Contract
+JOB0148,BI Analyst,Sample Company 33,Mumbai,2,7.9,"Excel, Statistics",Full-time
+JOB0149,Business Analyst,Sample Company 06,Chennai,2,5.1,"AWS, Machine Learning, SQL, Statistics, Tableau",Full-time
+JOB0150,Business Analyst,Sample Company 43,Mumbai,4,17.3,"Machine Learning, Python, Tableau",Contract
+JOB0151,Data Engineer,Sample Company 43,Mumbai,3,13.3,"Excel, Power BI, Python, Tableau",Internship
+JOB0152,Product Analyst,Sample Company 43,Mumbai,2,17.0,"Machine Learning, Power BI",Internship
+JOB0153,Data Engineer,Sample Company 15,Nagpur,1,16.7,"AWS, Power BI, Python, Statistics, Tableau",Contract
+JOB0154,Data Engineer,Sample Company 05,Hyderabad,5,6.6,"AWS, Python, SQL, Statistics, Tableau",Internship
+JOB0155,Python Developer,Sample Company 19,Pune,1,15.2,"Excel, Machine Learning, Power BI, Statistics",Full-time
+JOB0156,Product Analyst,Sample Company 11,Bengaluru,5,4.7,"AWS, Excel, Machine Learning, SQL, Statistics",Contract
+JOB0157,Business Analyst,Sample Company 09,Chennai,1,9.3,"Excel, Power BI",Internship
+JOB0158,Data Analyst,Sample Company 26,Nagpur,1,16.3,"Excel, Machine Learning, Statistics, Tableau",Full-time
+JOB0159,Data Engineer,Sample Company 37,Mumbai,1,9.4,"Power BI, Tableau",Internship
+JOB0160,Product Analyst,Sample Company 02,Chennai,0,4.4,"Excel, Power BI, Python, Statistics",Internship
+JOB0161,Business Analyst,Sample Company 19,Pune,0,13.1,"AWS, Excel, Power BI, SQL",Contract
+JOB0162,Data Engineer,Sample Company 42,Hyderabad,3,14.2,"Machine Learning, Python, Statistics",Full-time
+JOB0163,BI Analyst,Sample Company 39,Chennai,0,5.3,"Machine Learning, Power BI, Python, Tableau",Full-time
+JOB0164,Python Developer,Sample Company 38,Nagpur,0,12.8,"Machine Learning, Power BI, Python, SQL",Full-time
+JOB0165,Business Analyst,Sample Company 37,Mumbai,4,15.3,"Excel, Python, SQL, Tableau",Full-time
+JOB0166,Data Engineer,Sample Company 26,Pune,2,10.6,"Excel, Power BI",Contract
+JOB0167,BI Analyst,Sample Company 10,Mumbai,6,4.8,"AWS, Excel, Power BI, Tableau",Contract
+JOB0168,Business Analyst,Sample Company 02,Nagpur,0,17.9,"Excel, Python",Internship
+JOB0169,Product Analyst,Sample Company 43,Chennai,6,5.9,"Machine Learning, Power BI, Python, SQL, Tableau",Internship
+JOB0170,Business Analyst,Sample Company 12,Nagpur,0,11.3,"Power BI, Statistics",Internship
+JOB0171,BI Analyst,Sample Company 03,Chennai,4,10.3,"Excel, Statistics, Tableau",Internship
+JOB0172,Data Engineer,Sample Company 16,Mumbai,1,7.1,"Excel, Machine Learning, Python",Internship
+JOB0173,Python Developer,Sample Company 25,Mumbai,5,4.0,"Power BI, Python",Internship
+JOB0174,Product Analyst,Sample Company 35,Mumbai,6,16.4,"Python, SQL",Full-time
+JOB0175,Product Analyst,Sample Company 42,Hyderabad,0,6.2,"AWS, Power BI",Internship
+JOB0176,Data Analyst,Sample Company 19,Pune,0,5.6,"AWS, Excel, Python, Statistics",Internship
+JOB0177,Business Analyst,Sample Company 15,Hyderabad,2,3.8,"SQL, Statistics",Internship
+JOB0178,Business Analyst,Sample Company 36,Chennai,0,4.5,"Excel, Machine Learning, Python",Contract
+JOB0179,Product Analyst,Sample Company 34,Bengaluru,6,10.9,"Machine Learning, Power BI, SQL, Statistics, Tableau",Full-time
+JOB0180,BI Analyst,Sample Company 41,Nagpur,7,17.7,"Excel, Machine Learning, Python, SQL, Statistics",Full-time
